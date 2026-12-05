@@ -19,10 +19,10 @@ I'm passionate about technology, artificial intelligence, and building useful so
 
 - 🎓 B.Tech Graduate in Computer Science
 - 🤖 Interested in Artificial Intelligence and AI-powered applications
-- 🐍 Learning and building with Python
+- 🐍 Learning and building with Python and Java
 - 🚀 Exploring AI agents and automation
 - 💡 Love solving problems and creating practical projects
-- 🇰🇷 Aspiring to build my software engineering career in South Korea
+- 🌏 Aspiring to build my software engineering career in South Korea, Vietnam, and Japan
 - 🌱 Always learning and growing as a developer
 
 
