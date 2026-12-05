@@ -51,6 +51,21 @@ An AI-based project that matches candidate profiles with suitable job positions 
 
 🔗 [View Repository](https://github.com/sireeshabathu-oss/match-profile-to-positions)
 
+
+## 🌱 My Developer Journey
+
+💻 Learning by building real-world projects.
+
+🤖 Exploring Artificial Intelligence and AI agents.
+
+🐍 Improving my Python programming skills.
+
+🚀 Turning ideas into practical applications.
+
+✨ Every project is another step forward!
+
+
+
 </div>
 
 ## 📚 Currently Learning
