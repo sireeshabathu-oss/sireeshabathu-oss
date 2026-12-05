@@ -25,15 +25,48 @@ I'm passionate about technology, artificial intelligence, and building useful so
 - 🇰🇷 Aspiring to build my software engineering career in South Korea
 - 🌱 Always learning and growing as a developer
 
+
 ## 🛠️ Skills & Technologies
 
-| Category | Technologies |
-|---|---|
-| Programming | Python (Basics) |
-| AI | CrewAI, AI Agents |
-| APIs | Serper API |
-| Tools | Git, GitHub, VS Code |
-| Other | Software Engineering, Problem Solving |
+### 💻 Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+### ⚙️ Backend & APIs
+![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge)
+![DBMS](https://img.shields.io/badge/DBMS-4479A1?style=for-the-badge)
+![OOP](https://img.shields.io/badge/OOP-6A5ACD?style=for-the-badge)
+![Java Backend](https://img.shields.io/badge/Java_Backend-ED8B00?style=for-the-badge)
+
+### 🤖 AI & Machine Learning
+![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-8A2BE2?style=for-the-badge)
+
+### 🗄️ Databases
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### 🧪 Testing
+![API Testing](https://img.shields.io/badge/API_Testing-0A9EDC?style=for-the-badge)
+![Manual Testing](https://img.shields.io/badge/Manual_Testing-6A5ACD?style=for-the-badge)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+### 🔧 Tools & Platforms
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
+
+### 🌟 Soft Skills
+- Composed under pressure
+- Resolves disagreements through written communication
+- Provides structured feedback
+- Team collaboration
+
 
 
 ## 🚀 Featured Projects
