@@ -35,21 +35,49 @@ I'm passionate about technology, artificial intelligence, and building useful so
 | Tools | Git, GitHub, VS Code |
 | Other | Software Engineering, Problem Solving |
 
+
 ## 🚀 Featured Projects
 
-### 1. Competitive Intelligence Crew
+### 🤖 1. Competitive Intelligence Crew
 
-An AI-powered, two-agent market research system that searches for information and generates structured competitive intelligence reports.
+An AI-powered multi-agent system that researches market information and generates structured competitive intelligence reports.
 
-**Technologies:** Python, CrewAI, Serper API
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-7B61FF?style=flat-square)
+![Serper API](https://img.shields.io/badge/Serper_API-4285F4?style=flat-square)
+![AI](https://img.shields.io/badge/AI-Powered-8A2BE2?style=flat-square)
 
-🔗 [View Repository](https://github.com/sireeshabathu-oss/competitive-intelligence-crew)
+🔗 [Explore Project](https://github.com/sireeshabathu-oss/competitive-intelligence-crew)
 
-### 2. Match Profile to Positions
+---
 
-An AI-based project that matches candidate profiles with suitable job positions using CrewAI and LLM-based reasoning.
+### 💻 2. Match Profile to Positions
 
-🔗 [View Repository](https://github.com/sireeshabathu-oss/match-profile-to-positions)
+A project designed to match candidate profiles with suitable job opportunities.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![AI](https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=flat-square)
+
+🔗 [Explore Project](https://github.com/sireeshabathu-oss/match-profile-to-positions)
+
+---
+
+### 🎯 3. Profile ↔ Position Matcher
+
+A project focused on connecting candidate profiles with relevant job descriptions.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+🔗 [Explore Project](https://github.com/sireeshabathu-oss/Profile--position-matcher)
+
+---
+
+### 🌐 4. Portfolio
+
+My personal portfolio showcasing my projects and development journey.
+
+🔗 [Explore Portfolio](https://github.com/sireeshabathu-oss/Portfolio)
+
 
 
 ## 🌱 My Developer Journey
