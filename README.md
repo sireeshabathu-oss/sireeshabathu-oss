@@ -51,14 +51,6 @@ An AI-based project that matches candidate profiles with suitable job positions 
 
 🔗 [View Repository](https://github.com/sireeshabathu-oss/match-profile-to-positions)
 
-## 📈 GitHub Statistics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sireeshabathu-oss&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sireeshabathu-oss&layout=compact&theme=tokyonight&hide_border=true)
-
 </div>
 
 ## 📚 Currently Learning
