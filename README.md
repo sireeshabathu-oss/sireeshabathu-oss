@@ -71,8 +71,7 @@ An AI-based project that matches candidate profiles with suitable job positions 
 
 ## 🤝 Connect With Me
 
-- 💼 LinkedIn: Add your LinkedIn profile URL
-- 📧 Email: Add your professional email
+- 💼 LinkedIn: https://www.linkedin.com/in/bathu-sireesha-18681b180/
 
 ---
 
